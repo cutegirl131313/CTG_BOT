@@ -52,4 +52,4 @@ client.on('messageCreate', async (message) => {
   }
 });
 
-client.login('여기에_봇_토큰_넣기');
+client.login('MTU4NDUzNjk4MDAxOTIxNjQ2Ng.Gfo_Xx.FSjbByS0jzC7TFMvQ1w_f3V8SslwgKmR5jCXiY');
