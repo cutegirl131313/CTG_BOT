@@ -52,4 +52,4 @@ client.on('messageCreate', async (message) => {
   }
 });
 
-client.login('MTU4NDUzNjk4MDAxOTIxNjQ2Ng.Gfo_Xx.FSjbByS0jzC7TFMvQ1w_f3V8SslwgKmR5jCXiY');
+client.login('MTU4NDUzNjk4MDAxOTIxNjQ2Ng.GdWHJq.i0cd8FAuZ-rnHGcrXlIiY-3YRjFnErXuwg90oo');
