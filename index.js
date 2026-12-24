@@ -20,7 +20,7 @@ client.on('messageReactionAdd', async (reaction, user) => {
   if (reaction.emoji.name !== '✅') return;
 
   const member = await reaction.message.guild.members.fetch(user.id);
-  const role = reaction.message.guild.roles.cache.find(r => r.name === '인증됨');
+  const role = reaction.message.guild.roles.cache.find(r => r.name === 'member');
 
   if (role) {
     await member.roles.add(role);
